@@ -26,7 +26,7 @@ class _countState extends State<count> {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      useInheritedMediaQuery: true, // مهم عشان الباكيج تشتغل صح
+      useInheritedMediaQuery: true, 
       debugShowCheckedModeBanner: false,
       locale: DevicePreview.locale(context),
       builder: DevicePreview.appBuilder,
